@@ -1,0 +1,84 @@
+body {
+    background-color: powderblue;
+}
+
+h1 {
+    color: red;
+}
+
+p {
+    color: blue;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.left {
+    text-align: left;
+}
+
+header {
+    background-color: lightgrey;
+    padding: 10px;
+}
+
+footer {
+    background-color: lightgrey;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+article {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+section {
+    background-color: lightyellow;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+aside {
+    background-color: lightgreen;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+a {
+    color: rgb(93, 93, 153);
+    text-decoration: none;
+}
